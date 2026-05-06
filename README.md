@@ -58,17 +58,12 @@
 **Tools:** Git, VS Code, Hugging Face
 **Hardware:** Verilog, Xilinx, Altium
 
----
-
-## 📊 GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true)
 
 ---
 
 ## 📫 Connect With Me
 
-* LinkedIn: [Add Link]
+* LinkedIn: [https://www.linkedin.com/in/purnapragya-sinha]
 * Email: [purnapragya12@gmail.com](mailto:purnapragya12@gmail.com)
 
 ---
